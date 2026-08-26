@@ -1,0 +1,13 @@
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\bin\Debug\WfaVendas.exe.config
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\bin\Debug\WfaVendas.exe
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\bin\Debug\WfaVendas.pdb
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\bin\Debug\pt-BR\WfaVendas.resources.dll
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.csproj.AssemblyReference.cache
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.FrmCadClientes.resources
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.Properties.Resources.resources
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.FrmCadClientes.pt-BR.resources
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.csproj.GenerateResource.cache
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.csproj.CoreCompileInputs.cache
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\pt-BR\WfaVendas.resources.dll
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.exe
+C:\Users\pichau\Downloads\SoVendas_final\SoVendas\WfaVendas\obj\Debug\WfaVendas.pdb
